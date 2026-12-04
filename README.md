@@ -1,24 +1,24 @@
 # Constructor (DOS) — Patch 800×600 | GAME27
 
-Patch de engenharia reversa para **Constructor (1997, DOS/4GW)**. O GAME27 adapta o executável para modo de tela **800×600** e amplia a área jogável (*viewport*) de **416×416 para 576×480**, com ajustes no motor gráfico, câmera, *clipping*, diálogos e regiões de mouse.
+Patch de engenharia reversa para **Constructor (1997, DOS/4GW)**. O patch adapta o executável para modo de tela **800×600** e amplia a área jogável (*viewport*) de **416×416 para 576×480**, com ajustes no motor gráfico, câmera, *clipping*, diálogos e regiões de mouse.
 
-[**Baixar GAME27 — pacote para Windows/DOSBox**](../../releases/latest)
+[**Baixar patch — pacote para Windows/DOSBox**](../../releases/latest)
 
-> **Beta GAME27:** esta versão distribui somente o patcher Python. Não contém `GAME.EXE` nem arquivos comerciais do jogo. As imagens originais do jogo permanecem no lugar; a adaptação das artes é um marco separado do projeto.
+> **Beta GAME27:** esta versão distribui somente o patcher Python. Não contém o executável `GAME.EXE` nem arquivos comerciais do jogo. As imagens originais do jogo permanecem no lugar; a adaptação das artes é um marco separado do projeto.
 
 ## Capturas reais
 
-As imagens abaixo documentam os três estados de teste. A segunda captura usa uma moldura experimental adaptada e serve como demonstração visual; ela não faz parte do pacote GAME27. A terceira mostra o GAME27 com a arte original, que é a experiência incluída nesta versão.
+As imagens abaixo documentam os três estados de teste. A primeira é a tela original em 640x480. A segunda captura é nosso objetivo final do projeto: usa uma moldura experimental adaptada e serve como demonstração visual; ela não faz parte do pacote patch GAME27! A terceira mostra a situação final obtida pelo usuário que aplicar o patch na versão GAME27, ou seja é a experiência real fornecida nesta versão.
 
 ### 1. Constructor original — 640×480
 
 ![Jogo original em 640×480](screenshots/01-original-640x480.jpg)
 
-### 2. GAME27 com moldura experimental adaptada — 800×600
+### 2. Objetivo final do projeto - Artes redesenhadas para 800x60
 
 ![GAME27 com moldura experimental](screenshots/02-game27-frame-adapted-800x600.jpg)
 
-### 3. GAME27 com as artes originais — 800×600
+### 3. Situação atual do projeto - Patch GAME27
 
 ![GAME27 com artes originais](screenshots/03-game27-original-art-800x600.png)
 
@@ -31,8 +31,9 @@ O patcher reconhece as duas builds pelo SHA-256, independentemente do nome do ex
 | Retail / CD | 07 ago. 1997 | 1.156.937 bytes | 1.133 | `f9f806904b1ca5f5…ba836a90` | `8dd0fe0feacf1d48…89e8a068` |
 | Steam Classic | 05 set. 1997 | 1.162.853 bytes | 1.130 | `cecb6689b2c54433…f7450360` | `a79c626e0c35c7a0…f641a5de` |
 
-## O que o GAME27 modifica
+## O que o patch GAME27 modifica
 
+Você já poderá jogar com a área de jogo ampliada, porém as artes do jogo estarão em seu formato original, pois estamos criando as artes finais adaptadas.
 As alterações no executável são organizadas em 15 grupos técnicos:
 
 1. `VIDEO_800x600_CORE` — modo VESA 800×600, dimensões globais e buffers.
@@ -98,7 +99,7 @@ python game27.py --input origem\GAME.EXE --output destino\GAME.EXE
 
 - A suíte automatizada contém 8 testes com executáveis sintéticos e validações de segurança do patcher.
 - A execução dos testes automatizados foi aprovada.
-- O funcionamento do GAME27 foi aprovado em teste manual no DOSBox, conforme validação do mantenedor.
+- O funcionamento do patch GAME27 foi aprovado em teste manual no DOSBox, conforme validação do mantenedor.
 - Os testes sintéticos não substituem a verificação de hashes em executáveis reais de cada edição.
 
 Para executar a suíte localmente:
@@ -125,7 +126,7 @@ constructor-dos-800x600/
 
 ## Roadmap
 
-- [x] GAME27 — patch do executável para 800×600 / viewport 576×480.
+- [x] Patch GAME27 — patch do executável para 800×600 / viewport 576×480.
 - [ ] Milestone de artes — moldura STATUS.FLC, telas de abertura/menus e telas internas reconstruídas em GFX\DATA.FIL.
 - [ ] Guia de instalação completa da versão Steam Classic.
 
