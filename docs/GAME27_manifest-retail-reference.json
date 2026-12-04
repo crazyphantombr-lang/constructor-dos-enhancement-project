@@ -1,0 +1,74 @@
+{
+  "release": "GAME27",
+  "build": "retail_19970807",
+  "build_label": "Retail/CD (Aug 07 1997)",
+  "source": "GAME.EXE",
+  "source_sha256": "f9f806904b1ca5f52c781975ae90d9e96929fc005d6a17a69e090e81ba836a90",
+  "target": "GAME.EXE",
+  "target_sha256": "8dd0fe0feacf1d483faa93dc6e5f87d4a077b0d7d9bed3c74fd15d8b89e8a068",
+  "ignore_sha256_used": false,
+  "applied_count": 1133,
+  "already_patched_count": 0,
+  "groups": {
+    "VIDEO_800x600_CORE": {
+      "count": 12,
+      "desc": "Modo VESA 800x600, dimensoes globais de tela e alocacao de buffers"
+    },
+    "ISOMETRIC_STRIDE_800": {
+      "count": 232,
+      "desc": "Tabelas de stride/deslocamento isometrico (640 -> 800 px/linha)"
+    },
+    "VIEWPORT_CAMERA_ENGINE": {
+      "count": 41,
+      "desc": "Viewport jogavel 576x480, limites de camera e loops de renderizacao"
+    },
+    "VIEWPORT_BLIT_576x480": {
+      "count": 6,
+      "desc": "Rotinas de blit do viewport 576x480 (X=32..608, Y=32..512)"
+    },
+    "FULLSCREEN_CLIP_800x600": {
+      "count": 62,
+      "desc": "Janelas de clipping tela cheia (640x480 -> 800x600)"
+    },
+    "HUD_RIGHT_PANEL_640": {
+      "count": 87,
+      "desc": "Deslocamento do painel direito (radar, retratos, barra %) de X=480 -> X=640"
+    },
+    "MESSAGE_BAR_800x600": {
+      "count": 10,
+      "desc": "Reposicionamento da barra de mensagens inferior (X=40, Y=530, W=440)"
+    },
+    "POPUPS_MODAL_576x480": {
+      "count": 16,
+      "desc": "Centralizacao de popups/dialogos modais, altura Y=176 e tela cinza 576x480"
+    },
+    "TEXT_CENTER_576x480": {
+      "count": 14,
+      "desc": "Centralizacao de 14 titulos e avisos NAO CONSTRUIDO (X=240 -> X=320)"
+    },
+    "WORLDRADAR_576x480": {
+      "count": 4,
+      "desc": "Expansao da tela do Globo / Compra de Terrenos (WorldRadar) para 576x480"
+    },
+    "BUILDER_ESTATE_CLIP": {
+      "count": 9,
+      "desc": "SetClipWindow 576x480 no modo Construcao (Builder), Terrenos e destaque"
+    },
+    "OBJ3_SCREEN_BOUNDS": {
+      "count": 18,
+      "desc": "Limites globais de tela e mouse no Objeto 3 (640x480 -> 800x600)"
+    },
+    "OBJ3_VIEWPORT_MOUSE_576x480": {
+      "count": 88,
+      "desc": "Regioes de mouse do viewport no Objeto 3 (448x448 -> 608x512)"
+    },
+    "OBJ3_HUD_RIGHT_BUTTONS_640": {
+      "count": 378,
+      "desc": "Areas clicaveis dos botoes do painel direito no Objeto 3 (+160 px em X)"
+    },
+    "OBJ3_MENU_BUTTONS_800x600": {
+      "count": 156,
+      "desc": "Areas clicaveis dos menus (BGMAINMN, BGSYSTMN, BGGAMEMN, BGLOAD) em 800x600"
+    }
+  }
+}

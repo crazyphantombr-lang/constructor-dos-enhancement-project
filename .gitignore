@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.EXE
+*.BAK
+GAME27_manifest.json
+.venv/
+venv/
+.DS_Store
